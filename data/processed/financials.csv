@@ -494,9 +494,6 @@
 2026-03,quarterly,,부채총계,146703628000000.0,million KRW,total_liabilities
 2026-03,quarterly,,영업이익,57232797000000.0,million KRW,operating_income
 2026-03,quarterly,,매출액,133873444000000.0,million KRW,revenue
-2016-12,annual,legacy,매출액,109672506.0,reported,revenue
-2016-12,annual,legacy,영업이익,2638002.0,reported,operating_income
-2016-12,annual,legacy,영업활동으로 인한 현금흐름,6800635.0,reported,cfo
 2017-12,quarterly,legacy,매출액,74591090.0,reported,revenue
 2017-12,quarterly,legacy,영업이익,1142673.0,reported,operating_income
 2017-12,quarterly,legacy,당기순이익,29328245.0,reported,net_income
@@ -504,6 +501,9 @@
 2017-12,quarterly,legacy,현금및현금성자산,1.0,reported,cash
 2017-12,quarterly,legacy,매출채권,1.0,reported,receivables
 2017-12,quarterly,legacy,재고자산,2.0,reported,inventory
+2016-12,annual,legacy,매출액,109672506.0,reported,revenue
+2016-12,annual,legacy,영업이익,2638002.0,reported,operating_income
+2016-12,annual,legacy,영업활동으로 인한 현금흐름,6800635.0,reported,cfo
 2017-12,half,legacy,매출액,48139737.0,reported,revenue
 2017-12,half,legacy,영업이익,699039.0,reported,operating_income
 2017-12,half,legacy,당기순이익,18288474.0,reported,net_income
