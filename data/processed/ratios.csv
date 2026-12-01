@@ -257,3 +257,9 @@
 2026-06,half_year,debt_ratio,0.3110095471631653
 2026-06,half_year,equity_ratio,0.762770951717213
 2026-06,half_year,cfo_to_net_income,
+2026-09,quarterly,operating_margin,0.5502623109257068
+2026-09,quarterly,net_margin,
+2026-09,quarterly,current_ratio,3.098268475669221
+2026-09,quarterly,debt_ratio,0.2894104437311398
+2026-09,quarterly,equity_ratio,0.7755482397880392
+2026-09,quarterly,cfo_to_net_income,
